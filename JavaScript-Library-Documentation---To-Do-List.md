@@ -6,6 +6,6 @@ Things to document:
 * Structure of `userData`, which is based on `UserDTO`.
 * Strcuture of `heightData`.
 * Examples:
-  * Custom embedded confirmation (overriding `embeddedConfirmation.open` and `embeddedConfirmation.close`
-  * Custom embedded ad blocker warning confirmation (when `NoCostAdBlockerAction`=`ShowWarning`)  (overriding `embeddedAdBlockerDetection.openWarning` and `embeddedAdBlockerDetection.closeWarning`
-  * Custom embedded ad blocker dialog (when `NoCostAdBlockerAction`=`RequireDisable` or a resource is ad-supported)
+  * Custom embedded confirmation: overriding `embeddedConfirmation.open` and `embeddedConfirmation.close`
+  * Custom embedded ad blocker warning confirmation (when `NoCostAdBlockerAction`=`ShowWarning`): overriding `embeddedAdBlockerDetection.openWarning` and `embeddedAdBlockerDetection.closeWarning`
+  * Custom embedded ad blocker dialog (when `NoCostAdBlockerAction`=`RequireDisable` or a resource is ad-supported): overriding `embeddedAdBlockerDetection.openDialog` and `embeddedAdBlockerDetection.closeDialog`
