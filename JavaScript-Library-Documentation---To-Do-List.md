@@ -2,9 +2,9 @@
 
 ## JSON Objects ##
 * Structure of `resourceAccessData`, including possible enum values. This is based on `ResourceAccessDataDTO`.
- * Note: Do not document the following properties, which are being deprecated:
-  * `resourceAccessData.AccessAction`
-  * `resourceAccessData.PaywallDisplayStyle`
+  * Note: Do not document the following properties, which are being deprecated:
+    * `resourceAccessData.AccessAction`
+    * `resourceAccessData.PaywallDisplayStyle`
 * Structure of `userData`, which is based on `UserDTO`.
 * Strcuture of `heightData`.
 
